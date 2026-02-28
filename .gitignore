@@ -1,0 +1,16 @@
+node_modules
+artifacts
+cache
+typechain-types
+ignition/deployments
+
+# Coverage
+coverage
+coverage.json
+
+# Environment variables
+.env
+
+# IDE
+.vscode
+.idea
